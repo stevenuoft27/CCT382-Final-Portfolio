@@ -8,22 +8,25 @@ A Unity 3D action and traversal prototype built around a responsive third-person
 
 ## GIF Previews by Mechanic
 
-
 * **Locomotion & Camera Control (`ThirdPersonCamera` + New Input System):**
-  `![Locomotion and Camera GIF](Media/locomotion-camera.gif)`
   *Shows movement across keyboard/mouse and gamepad inputs, Animator Blend Tree/action transitions, and cursor lock/unlock behavior when UI panels open.*
 
+  ![Locomotion and Camera GIF](Media/locomotion-camera.gif)
+
 * **AI Patrol, Detection & Pursuit (`GuardAI` + `NavMeshAgent`):**
-  `![AI Patrol and Chase GIF](Media/ai-patrol-chase.gif)`
   *Shows waypoint patrolling, perception cone and line-of-sight (LOS) detection, alert material swapping, and `NavMesh` pursuit.*
 
+  ![AI Patrol and Chase GIF](Media/ai-patrol-chase.gif)
+
 * **Melee Combat & Health/Stamina Feedback (`PlayerInteraction`, `GuardHealth`, `FloatVariableSO` / `Health`):**
-  `![Melee Combat and Health GIF](Media/combat-health.gif)`
   *Shows multi-raycast fan-spread melee hits damaging guards and guard attacks updating player health and UI feedback.*
 
+  ![Melee Combat and Health GIF](Media/combat-health.gif)
+
 * **Win/Lose States & Scene Restart (`WinManager`, `LoseManager`):**
-  `![Win Lose and Restart GIF](Media/win-lose-restart.gif)`
   *Shows win/lose panel activation, cursor unlock for UI clicks, and scene reload with reset health and guard state.*
+
+  ![Win Lose and Restart GIF](Media/win-lose-restart.gif)
 
 ---
 
